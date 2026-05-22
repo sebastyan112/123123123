@@ -1,0 +1,50 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 100;
+    background-color: aqua;
+    color: indigo;
+}
+
+header {
+    background-color: aquamarine;
+    text-align: center;
+    padding: 70;
+}
+
+header img {
+    height: 40;
+    vertical-align: middle;
+    margin-right: 10px;
+}
+
+main {
+    max-width: 90000px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+.cord {
+    border: 2px solid #ff4400;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: ;
+}
+
+.detail-card {
+    max-width: 250px;
+    border: 2px solid #ff4400;
+    border-radius: 8px;
+    padding: : 20px;
+    text-align: center;
+    background: white;
+}
+
+.detail-card img {
+    max-width: 100%;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+div {
+    border: 2px solid #ff4400;
+}
